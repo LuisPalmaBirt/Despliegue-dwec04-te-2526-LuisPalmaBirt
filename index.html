@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script type="module" src="js/script.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <title>LibroRadar</title>
+</head>
+
+<body>
+    <header>
+        <div class="header-contenido">
+            <h1>LibroRadar</h1>
+            <span class="slogan">Sigue las historias que todos leen</span>
+            <div class="busqueda">
+                <input type="text" id="input-busqueda" placeholder="Buscar libro...">
+                <button id="btn-buscar">Buscar</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <div id="resultados" class="fila"></div>
+
+        <!-- El panel de detalles esta oculto y aparece cuando se selecciona un libro -->
+        <div id="panel-detalles">
+            <div class="panel-cerrado">
+                <button id="cerrar-panel">✕</button>
+                <div id="contenido-panel"></div>
+            </div>
+            <h3>📊 Lectores por año</h3>
+            <div class="rango">
+                <label>Desde: <input type="number" id="desde"></label>
+                <label>Hasta: <input type="number" id="hasta"></label>
+                <button id="btn-filtrar">Filtrar</button>
+            </div>
+            <canvas id="grafico-lectores"></canvas>
+        </div>
+    </main>
+</body>
+
+</html>
